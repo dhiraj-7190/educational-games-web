@@ -1,0 +1,202 @@
+body {
+    font-family: 'Roboto', Arial, sans-serif;
+    margin: 0;
+    background: #f4f8fb;
+    color: #222;
+}
+
+header {
+    background: linear-gradient(90deg, #4FACFE 0%, #00F2FE 100%);
+    color: #fff;
+    padding: 60px 0 40px 0;
+    text-align: center;
+}
+
+.header-container h1 {
+    font-family: 'Baloo 2', cursive;
+    font-size: 2.8rem;
+    margin-bottom: 8px;
+}
+
+.subtitle {
+    font-size: 1.3rem;
+    margin-bottom: 22px;
+}
+
+.cta-btn {
+    display: inline-block;
+    background: #fff;
+    color: #0099cc;
+    font-weight: bold;
+    padding: 12px 32px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-size: 1.05rem;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.10);
+    transition: background 0.2s, color 0.2s;
+}
+.cta-btn:hover {
+    background: #0099cc;
+    color: #fff;
+}
+
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.about {
+    background: #fff;
+    padding: 44px 0;
+    text-align: center;
+}
+.about h2 {
+    font-family: 'Baloo 2', cursive;
+    color: #0099cc;
+    margin-bottom: 15px;
+}
+
+.games {
+    padding: 50px 0 30px 0;
+}
+.games h2 {
+    font-family: 'Baloo 2', cursive;
+    color: #0099cc;
+    text-align: center;
+    margin-bottom: 32px;
+}
+
+.game-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    justify-content: center;
+}
+
+.game-card {
+    background: #f9fdff;
+    border-radius: 18px;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.07);
+    padding: 24px;
+    max-width: 260px;
+    flex: 1 1 220px;
+    text-align: center;
+    transition: transform 0.18s;
+}
+.game-card:hover {
+    transform: translateY(-7px) scale(1.03);
+}
+.game-card img {
+    width: 90px;
+    height: 90px;
+    object-fit: contain;
+    margin-bottom: 12px;
+}
+.game-card h3 {
+    font-family: 'Baloo 2', cursive;
+    font-size: 1.2rem;
+    margin: 10px 0 6px 0;
+    color: #006b99;
+}
+.game-card p {
+    font-size: 0.98rem;
+    margin-bottom: 8px;
+}
+.classes {
+    background: #e0f2fb;
+    color: #0099cc;
+    border-radius: 12px;
+    padding: 3px 11px;
+    font-size: 0.9rem;
+}
+
+.testimonials {
+    background: #e9f8fa;
+    padding: 48px 0;
+}
+.testimonials h2 {
+    font-family: 'Baloo 2', cursive;
+    color: #0099cc;
+    text-align: center;
+    margin-bottom: 25px;
+}
+.testimonial-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 28px;
+}
+.testimonial {
+    background: #fff;
+    border-radius: 14px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.07);
+    max-width: 320px;
+    padding: 20px 24px;
+    font-style: italic;
+    font-size: 1rem;
+}
+.testimonial span {
+    display: block;
+    margin-top: 10px;
+    font-style: normal;
+    color: #0099cc;
+    font-weight: bold;
+}
+
+.signup {
+    background: linear-gradient(90deg, #43e97b 0%, #38f9d7 100%);
+    color: #fff;
+    padding: 50px 0;
+    text-align: center;
+}
+.signup h2 {
+    font-family: 'Baloo 2', cursive;
+    margin-bottom: 12px;
+}
+.signup-form {
+    margin-top: 18px;
+}
+.signup-form input[type="email"] {
+    padding: 10px 18px;
+    border-radius: 18px;
+    border: none;
+    font-size: 1rem;
+    margin-right: 8px;
+    width: 230px;
+    max-width: 70vw;
+}
+.signup-form button {
+    padding: 10px 24px;
+    border-radius: 18px;
+    border: none;
+    background: #fff;
+    color: #37bc98;
+    font-weight: bold;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background 0.2s, color 0.2s;
+}
+.signup-form button:hover {
+    background: #37bc98;
+    color: #fff;
+}
+
+footer {
+    background: #0099cc;
+    color: #fff;
+    text-align: center;
+    padding: 18px 0;
+    font-size: 0.97rem;
+    margin-top: 0;
+}
+
+@media (max-width: 800px) {
+    .game-grid, .testimonial-grid {
+        flex-direction: column;
+        align-items: center;
+    }
+    .game-card, .testimonial {
+        max-width: 95vw;
+    }
+}
