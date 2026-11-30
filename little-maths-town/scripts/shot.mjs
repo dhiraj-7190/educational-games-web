@@ -4,7 +4,7 @@ import { readFileSync } from 'node:fs';
 
 const [, , path = '/', out = 'screens/shot.png', wait = '2500', w = '1280', h = '720', script] = process.argv;
 const browser = await puppeteer.launch({
-  executablePath: '/usr/local/bin/google-chrome',
+  executablePath: process.env.CHROME_PATH ?? '/usr/local/bin/google-chrome',
   args: ['--no-sandbox', '--autoplay-policy=no-user-gesture-required', '--use-fake-ui-for-media-stream'],
   headless: 'new',
 });

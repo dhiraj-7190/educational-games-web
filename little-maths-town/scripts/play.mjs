@@ -1,7 +1,7 @@
 // Scripted play-through with real pointer drags: node scripts/play.mjs <scenario> <outPrefix>
 import puppeteer from 'puppeteer-core';
 const [, , scenario = 'K01', prefix = 'screens/play'] = process.argv;
-const browser = await puppeteer.launch({ executablePath: '/usr/local/bin/google-chrome', args: ['--no-sandbox'], headless: 'new' });
+const browser = await puppeteer.launch({ executablePath: process.env.CHROME_PATH ?? '/usr/local/bin/google-chrome', args: ['--no-sandbox'], headless: 'new' });
 const page = await browser.newPage();
 await page.setViewport({ width: 1280, height: 720 });
 const errors = [];
