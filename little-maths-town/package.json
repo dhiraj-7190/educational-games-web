@@ -1,0 +1,26 @@
+{
+  "name": "little-maths-town",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Little Maths Town - a playful kindergarten maths game (K01-K30).",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit",
+    "voice:lines": "tsx scripts/voice-lines.ts",
+    "voice:build": "npm run voice:lines && python3 scripts/build_voice.py"
+  },
+  "devDependencies": {
+    "puppeteer-core": "^23.11.1",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2",
+    "vite": "^6.0.7",
+    "vitest": "^2.1.8"
+  },
+  "dependencies": {
+    "@fontsource/fredoka": "^5.1.0"
+  }
+}
